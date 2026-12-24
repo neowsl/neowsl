@@ -6,7 +6,7 @@
 	<a href="https://niri.org"><img src="https://img.shields.io/badge/WC-niri-eba0ac?style=flat&logo=niri" /></a>
 	<a href="https://neovim.io"><img src="https://img.shields.io/badge/EDITOR-Neovim-a6e3a1?style=flat&logo=neovim" /></a>
 	<br />
-	<a href="https://codeberg.org/nealwang"><img src="https://img.shields.io/badge/CODEBERG-74c7ec?style=flat&logo=codeberg" /></a>
+	<a href="https://git.nealwang.dev/neo"><img src="https://img.shields.io/badge/Forgejo-eba0ac?style=flat&logo=forgejo" /></a>
 	<a href="mailto:me@nealwang.dev"><img src="https://img.shields.io/badge/EMAIL-me@nealwang.dev-b4befe?style=flat&logo=protonmail" /></a>
 	<a href="https://linkedin.com/in/nealwang-sh"><img src="https://img.shields.io/badge/LINKEDIN-Neal_Wang-74c7ec?style=flat&logo=linkedin" /></a>
 	<br />
